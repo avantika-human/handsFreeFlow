@@ -1,0 +1,10 @@
+add this in modelfile later:
+
+4. click
+   {"action": "click", "x": number, "y": number}
+
+5. move mouse
+   {"action": "move mouse", "x": number, "y": number}
+
+6. wait
+   {"action": "wait", "seconds": number}
