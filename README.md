@@ -38,6 +38,6 @@ Requires Ollama running locally with qwen2.5:3b pulled.
 - App detection depends on window title matching
 
 ## Planned
-- Wake word detection ("Hey Lola")
+- Wake word detection ("Hey Manga")
 - Screenshot + vision for context-aware commands
 - Support for more folders and browsers
